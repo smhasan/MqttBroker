@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11415.280 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MqttBroker.Server", "MqttBroker.Server.csproj", "{47CCA3E7-4BAB-EFA6-44AE-5C4E590A3FE0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MqttBroker.Client", "..\MqttBroker.Client\MqttBroker.Client.csproj", "{14C4403C-2742-0192-2F3F-50B2FCD62AAB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MqttBroker.SubscriberService", "..\MqttBroker.SubscriberService\MqttBroker.SubscriberService.csproj", "{6AFD8551-72E9-1493-3882-8F1862866FD9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47CCA3E7-4BAB-EFA6-44AE-5C4E590A3FE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47CCA3E7-4BAB-EFA6-44AE-5C4E590A3FE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47CCA3E7-4BAB-EFA6-44AE-5C4E590A3FE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47CCA3E7-4BAB-EFA6-44AE-5C4E590A3FE0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14C4403C-2742-0192-2F3F-50B2FCD62AAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14C4403C-2742-0192-2F3F-50B2FCD62AAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14C4403C-2742-0192-2F3F-50B2FCD62AAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14C4403C-2742-0192-2F3F-50B2FCD62AAB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AFD8551-72E9-1493-3882-8F1862866FD9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AFD8551-72E9-1493-3882-8F1862866FD9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AFD8551-72E9-1493-3882-8F1862866FD9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AFD8551-72E9-1493-3882-8F1862866FD9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1BF35BCE-1F73-4CE1-A934-9534EA358054}
+	EndGlobalSection
+EndGlobal
